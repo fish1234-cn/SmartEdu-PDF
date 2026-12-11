@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smartedu-pdf"
+description = "国家中小学智慧教育平台教材 PDF 批量下载 CLI"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dynamic = ["version"]
+
+[project.scripts]
+smartedu-pdf = "smartedu_pdf:main"
+spdf = "smartedu_pdf:main"
+
+[tool.setuptools]
+py-modules = ["smartedu_pdf"]
+
+[tool.setuptools.dynamic]
+version = { attr = "smartedu_pdf.__version__" }
